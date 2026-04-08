@@ -1,0 +1,185 @@
+h2 {
+    color: blueviolet;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+
+}
+
+
+
+
+.inputbox {
+    width: 850px;
+    margin: 50px auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    font-size: 22px;
+    position: relative;
+    gap: 10px;
+
+
+}
+
+
+
+input,
+select {
+    width: 30%;
+
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    transition: 0.3s;
+    padding: 6px;
+
+}
+
+/* Focus effect */
+input:focus,
+select:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 5px #007bff;
+    text-indent: 4px;
+}
+
+/* Readonly fields style */
+
+
+button {
+    width: 20%;
+    padding: 1px;
+    height: 30px;
+    background: skyblue;
+    color: black;
+    border: 2px solid black;
+    border-radius: 5px;
+    font-size: 20px;
+    cursor: pointer;
+    margin-left: 40%;
+    transition: 1.5s;
+}
+
+button:hover {
+    background: #0056b3;
+    width: 20.5%;
+    color: white;
+}
+
+#course {
+    width: 40%;
+}
+
+#mob {
+    width: 25%;
+}
+
+/* image satelment */
+
+.box {
+    position: relative;
+    /* container base */
+    width: 100%;
+    max-width: 800px;
+    margin: auto;
+    display: none;
+}
+
+.hidebtn {
+    display: none;
+}
+
+.box img {
+    width: 100%;
+    height: auto;
+    padding: 5px;
+    border: 2px solid black;
+    display: block;
+}
+
+.box p {
+    position: absolute;
+
+
+
+
+
+}
+
+.name {
+    top: 29.7%;
+    left: 150px;
+    font-size: 18px;
+    text-transform: capitalize;
+}
+
+.father {
+    top: 29.7%;
+    left: 68%;
+    font-size: 18px;
+    text-transform: capitalize;
+}
+
+.mobnum {
+    top: 34.8%;
+    left: 27%;
+    font-size: 18px;
+}
+
+.add {
+    top: 34.2%;
+    left: 65%;
+    font-size: 18px;
+    text-transform: capitalize;
+}
+
+.cour {
+    top: 46.5%;
+    left: 14%;
+    font-size: 20px;
+    text-transform: uppercase;
+
+
+}
+
+.tfee {
+    top: 46.7%;
+    left: 52%;
+    font-size: 20px;
+}
+
+.rfee {
+    top: 46.5%;
+    left: 67%;
+    font-size: 20px;
+}
+
+.amount {
+    top: 46.5%;
+    left: 83%;
+    font-size: 20px;
+}
+
+.reciptnum {
+    top: 24.5%;
+    left: 22%;
+}
+
+.roll {
+    top: 24.5%;
+    left: 82%;
+}
+
+.date {
+    top: 25.5%;
+    left: 45%;
+}
+
+.dur {
+    top: 68%;
+    left: 45%;
+    text-transform: capitalize;
+}
